@@ -1,3 +1,12 @@
+## [0.6.1](https://github.com/AllenNeuralDynamics/aind-fiber-photometry-harp-pipeline/compare/v0.6.0...v0.6.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* use latest release of metadata capsule ([#26](https://github.com/AllenNeuralDynamics/aind-fiber-photometry-harp-pipeline/issues/26)) ([7e192d4](https://github.com/AllenNeuralDynamics/aind-fiber-photometry-harp-pipeline/commit/7e192d4f8a8a721d9d9c05147bc620044d1aa0d6))
+
+
+
 # [0.6.0](https://github.com/AllenNeuralDynamics/aind-fiber-photometry-harp-pipeline/compare/v0.5.0...v0.6.0) (2026-11-25)
 
 
@@ -31,15 +40,6 @@
 ### Features
 
 * update pipeline connections and capsule versions ([#18](https://github.com/AllenNeuralDynamics/aind-fiber-photometry-harp-pipeline/issues/18)) ([dbfc124](https://github.com/AllenNeuralDynamics/aind-fiber-photometry-harp-pipeline/commit/dbfc124404c2f5d808c6987ee48cf03ff7c253fb))
-
-
-
-# [0.2.0](https://github.com/AllenNeuralDynamics/aind-fiber-photometry-harp-pipeline/compare/v0.1.1...v0.2.0) (2026-11-11)
-
-
-### Features
-
-* use latest released capsule ([#16](https://github.com/AllenNeuralDynamics/aind-fiber-photometry-harp-pipeline/issues/16)) ([0c8189d](https://github.com/AllenNeuralDynamics/aind-fiber-photometry-harp-pipeline/commit/0c8189dd64a78d19e1a4fc387741f0c26910d6c4))
 
 
 
