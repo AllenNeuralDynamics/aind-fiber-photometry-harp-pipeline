@@ -7,7 +7,7 @@
 				"id": "603a2149-6281-4a7b-bbd6-ff50ca0e064e",
 				"name": "aind-fip-dff",
 				"slug": "1001867",
-				"version": 21,
+				"version": 22,
 				"app_panel": true
 			},
 			"resources": {
@@ -68,7 +68,7 @@
 				"id": "55a33c6a-19f5-4edc-90f0-d1e5b69e51c8",
 				"name": "aind-fip-harp-qc-raw",
 				"slug": "7675914",
-				"version": 6
+				"version": 7
 			},
 			"resources": {
 				"cpus": 1,
