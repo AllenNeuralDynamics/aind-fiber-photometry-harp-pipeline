@@ -1,5 +1,5 @@
 #!/usr/bin/env nextflow
-// hash:sha256:eb909b2fd6a81cc9469874f8e69fec454593b2ec99f05591c4afe509d1df5d23
+// hash:sha256:a3a589e3b83b62b45b412db0870377ec4370675cfe7df850ae80243db11ad340
 
 // capsule - aind-fip-harp-base-nwb
 process capsule_aind_fip_harp_base_nwb_3 {
@@ -198,7 +198,7 @@ process capsule_aind_metadata_manager_capsule_5 {
 	"""
 }
 
-params.fiber_raw_data_url = 's3://aind-open-data/804430_2025-10-30_23-15-07'
+params.fiber_raw_data_url = 's3://aind-open-data/877508_2026-12-16_21-38-23'
 
 workflow {
 	// input data
